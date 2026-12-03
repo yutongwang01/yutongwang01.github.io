@@ -6,7 +6,8 @@
 .interest__media figcaption,.concert-gallery figcaption{margin-top:.65rem;color:var(--muted);font-size:var(--small)}
 .interest__number{margin-bottom:3.25rem;color:var(--sand);font:var(--small) var(--mono)}
 .interest__copy h2{margin-bottom:1.25rem;font-size:var(--h2)}
-.interest__copy>p:last-child{max-width:34rem;margin:0;color:var(--muted)}
+.interest__copy>h2+p{max-width:34rem;margin:0;color:var(--muted)}
+.interest__copy>.interest__media{margin-top:1.5rem}
 
 .interest--concert{grid-template-columns:minmax(18rem,.8fr) minmax(0,1.65fr)}
 .concert-album{min-width:0}
@@ -29,6 +30,9 @@
 .concert-gallery__crowd{grid-column:1/-1;aspect-ratio:16/9;object-position:center 58%}
 .concert-gallery__close-up{grid-column:1;grid-row:2/4;aspect-ratio:4/3}
 .concert-gallery__stage,.concert-gallery__arena{grid-column:2;aspect-ratio:16/9}
+.race-gallery{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.race-gallery img{height:auto}
+.race-gallery img:first-child{grid-column:1/-1}
 
 .interest--travel{grid-template-columns:1fr;align-items:start}
 .interest--travel .interest__copy{max-width:44rem}
