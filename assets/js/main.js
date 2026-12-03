@@ -135,6 +135,12 @@ if(travelMapElement&&window.L){
       ariaLabel:"Open the Vatican City August 2014 photo album"
     },
     {
+      name:"Las Vegas",
+      coordinates:[36.1699,-115.1398],
+      albumId:"las-vegas-album",
+      ariaLabel:"Open the Las Vegas November 2026 photo album"
+    },
+    {
       name:"Los Angeles",
       coordinates:[34.0522,-118.2437],
       albumId:"los-angeles-album",

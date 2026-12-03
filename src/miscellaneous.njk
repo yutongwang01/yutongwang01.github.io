@@ -69,6 +69,24 @@ permalink: /miscellaneous/index.html
         <p class="travel-map__loading">Loading interactive map</p>
       </div>
 
+      <dialog class="travel-album" id="las-vegas-album" aria-labelledby="las-vegas-album-title">
+        <div class="travel-album__inner">
+          <header class="travel-album__header">
+            <div>
+              <p class="travel-album__meta">Nevada / November 21–22, 2026</p>
+              <h3 id="las-vegas-album-title">Las Vegas</h3>
+            </div>
+            <button class="travel-album__close" type="button" data-travel-close>Close</button>
+          </header>
+          <p class="travel-album__intro">The Sphere lit up for Grand Prix weekend. The next day I explored the Strip, from the canals at The Venetian to the Welcome to Fabulous Las Vegas sign.</p>
+          <div class="travel-album__gallery travel-album__gallery--las-vegas">
+            {% for photo in lasVegasPhotos %}
+            <img src="/assets/images/travel/las-vegas-{{ photo.file }}.jpg" alt="{{ photo.alt }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+            {% endfor %}
+          </div>
+        </div>
+      </dialog>
+
       <dialog class="travel-album" id="yosemite-album" aria-labelledby="yosemite-album-title">
         <div class="travel-album__inner">
           <header class="travel-album__header">
